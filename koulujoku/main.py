@@ -160,7 +160,7 @@ dcFS = crypting.decrypt(split_data[1], key)
 decompressed_tasks = parse_tasks(dcFS.decode())
 
 #Debug, disable please uwu😟
-if True:
+if False:
     print(f"Loaded {len(decompressed_tasks)} tasks from fs.txt")
     for i, task in enumerate(decompressed_tasks):
         print(f"Task {i}: {task}")
